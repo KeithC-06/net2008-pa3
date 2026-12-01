@@ -1,0 +1,6 @@
+---
+ansible_python_interpreter: /usr/bin/python3
+student_id_last4: "{{ lookup('env', 'STUDENT_ID_LAST4') }}"
+summary_json_path: /out/summary.json
+nginx_site_path: /etc/nginx/sites-enabled/default
+web_root: /var/www/html
